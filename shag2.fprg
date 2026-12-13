@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="shag2"/>
+        <attribute name="authors" value="free-a5117acb"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-13 09:55:19 "/>
+        <attribute name="created" value="ZnJlZS1hNTExN2FjYjtQQy0wNTsyMDI2LTEyLTEzOyIwOTozMDo1MSAiOzI1NDM="/>
+        <attribute name="edited" value="ZnJlZS1hNTExN2FjYjtQQy0wNTsyMDI2LTEyLTEzOyIwOTo1NToxOSAiOzI7MjY2Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="t1, t2, t3" type="Integer" array="False" size=""/>
+            <declare name="avg" type="Real" array="False" size=""/>
+            <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086; &#1076;&#1085;&#1077;&#1081;?&quot;" newline="True"/>
+            <declare name="days" type="Integer" array="False" size=""/>
+            <input variable="days"/>
+            <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1091; &#1087;&#1077;&#1088;&#1074;&#1086;&#1075;&#1086; &#1076;&#1085;&#1103;&quot;" newline="True"/>
+            <input variable="t1"/>
+            <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1091; &#1074;&#1090;&#1086;&#1088;&#1086;&#1075;&#1086; &#1076;&#1085;&#1103;&quot;" newline="True"/>
+            <input variable="t2"/>
+            <output expression="&quot;&#1074;&#1074;&#1077;&#1076;&#1080;&#1090;&#1077; &#1090;&#1077;&#1084;&#1087;&#1077;&#1088;&#1072;&#1090;&#1091;&#1088;&#1091; &#1090;&#1088;&#1077;&#1090;&#1100;&#1077;&#1075;&#1086; &#1076;&#1085;&#1103;&quot;" newline="True"/>
+            <input variable="t3"/>
+            <assign variable="avg" expression="(t1+t2+t3)/3"/>
+            <output expression="&quot;&#1089;&#1088;&#1077;&#1076;&#1085;&#1103;&#1103;: &quot; &amp; avg" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
